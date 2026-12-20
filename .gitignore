@@ -1,0 +1,8 @@
+# Local private logs, SQLite database, and generated CSV exports
+real_system_events.csv
+*.db
+reports/*.csv
+
+# Python cache files
+__pycache__/
+*.pyc
